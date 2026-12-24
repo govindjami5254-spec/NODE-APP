@@ -9,7 +9,7 @@ RUN npm install --omit=dev
 COPY src ./src
 
 ENV NODE_ENV=production
-
+#port
 EXPOSE 5000
 
 CMD ["node", "src/server.js"]
